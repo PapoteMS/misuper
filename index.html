@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8fa">
+    <title>Mi Súper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header class="header">
+            <div>
+                <span class="eyebrow">ORGANIZA TUS COMPRAS</span>
+                <h1>Mi Súper <span>🛒</span></h1>
+                <p>Tu lista de compras, siempre organizada.</p>
+            </div>
+            <div class="cart-icon">🛍️</div>
+        </header>
+
+        <section class="summary">
+            <div class="summary-card">
+                <span>Pendientes</span>
+                <strong id="pendingCount">0</strong>
+            </div>
+            <div class="summary-card">
+                <span>Comprados</span>
+                <strong id="boughtCount">0</strong>
+            </div>
+            <div class="summary-card">
+                <span>Total</span>
+                <strong id="totalCount">0</strong>
+            </div>
+        </section>
+
+        <section class="add-section">
+            <h2>Agregar producto</h2>
+
+            <form id="productForm">
+                <input
+                    type="text"
+                    id="productInput"
+                    placeholder="Ej. Leche, manzanas, café..."
+                    autocomplete="off"
+                    required
+                >
+
+                <select id="categoryInput" aria-label="Categoría">
+                    <option value="bebida">🥤 Bebida</option>
+                    <option value="fruta">🍎 Fruta</option>
+                    <option value="verdura">🥦 Verdura</option>
+                    <option value="lacteo">🥛 Lácteo</option>
+                    <option value="carne">🥩 Carne</option>
+                    <option value="panaderia">🍞 Panadería</option>
+                    <option value="limpieza">🧽 Limpieza</option>
+                    <option value="despensa">🥫 Despensa</option>
+                    <option value="otro">📦 Otro</option>
+                </select>
+
+                <button type="submit" class="add-button">
+                    + Agregar
+                </button>
+            </form>
+        </section>
+
+        <section class="list-section">
+
+            <div class="list-heading">
+                <h2>Mi lista</h2>
+                <button id="clearBought" class="clear-button">
+                    Limpiar comprados
+                </button>
+            </div>
+
+            <div class="filters" id="filters">
+                <button class="filter active" data-filter="todos">
+                    Todos
+                </button>
+                <button class="filter" data-filter="bebida">🥤 Bebidas</button>
+                <button class="filter" data-filter="fruta">🍎 Frutas</button>
+                <button class="filter" data-filter="verdura">🥦 Verduras</button>
+                <button class="filter" data-filter="lacteo">🥛 Lácteos</button>
+                <button class="filter" data-filter="carne">🥩 Carnes</button>
+                <button class="filter" data-filter="panaderia">🍞 Panadería</button>
+                <button class="filter" data-filter="limpieza">🧽 Limpieza</button>
+                <button class="filter" data-filter="despensa">🥫 Despensa</button>
+                <button class="filter" data-filter="otro">📦 Otros</button>
+            </div>
+
+            <div id="productList" class="product-list">
+                <!-- JavaScript inserts products here -->
+            </div>
+
+            <div id="emptyMessage" class="empty-message">
+                <span>🛒</span>
+                <h3>Tu lista está vacía</h3>
+                <p>Agrega tu primer producto para comenzar.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            Mi Súper · Tu asistente de compras
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
