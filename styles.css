@@ -1,11 +1,11 @@
 
 :root {
-    --background: #f7f8fa;
+    --background: #e8e8e8;
     --surface: #ffffff;
     --text: #20252d;
     --muted: #858d99;
     --primary: #246b55;
-    --border: #e9edf0;
+    --border: #dcdfe3;
 }
 
 * {
@@ -226,7 +226,7 @@ button {
     white-space: nowrap;
 }
 
-/* Category colors */
+/* CATEGORY COLORS */
 
 .tag-bebida {
     background: #e0f0ff;
@@ -311,6 +311,8 @@ footer {
     padding: 15px;
 }
 
+/* MOBILE RESPONSIVE */
+
 @media (max-width: 600px) {
     body {
         padding: 20px 12px;
@@ -320,7 +322,8 @@ footer {
         font-size: 29px;
     }
 
-    .add-section, .list-section {
+    .add-section,
+    .list-section {
         padding: 16px;
     }
 
